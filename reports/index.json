@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-01T12:54:47.375193+09:00",
+  "updated_at": "2026-12-01T22:51:09.537066+09:00",
   "company": "에이치디현대(주)",
   "stock_code": "267250",
   "corp_code": "01205709",
@@ -299,6 +299,14 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515002071",
       "archive": "reports/2026/Quarterly_20260515002071.zip",
       "archive_status": "already_saved"
+    },
+    {
+      "year": 2026,
+      "label": "Quarterly",
+      "rcept_no": "20261116001460",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
+      "archive": "reports/2026/Quarterly_20261116001460.zip",
+      "archive_status": "saved"
     }
   ]
 }

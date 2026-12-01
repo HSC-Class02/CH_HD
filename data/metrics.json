@@ -7,7 +7,7 @@
     "market": "KOSPI",
     "currency": "KRW"
   },
-  "updated_at": "2026-11-01T12:54:47.375193+09:00",
+  "updated_at": "2026-12-01T22:51:09.537066+09:00",
   "data_start_year": 2015,
   "units": {
     "amount": "KRW",
@@ -1786,6 +1786,38 @@
       "interest_coverage": 2.2183011281117575,
       "revenue_yoy_pct": 30.20348475050612,
       "operating_income_yoy_pct": 262.16246253604226
+    },
+    {
+      "period": "2026 Q3",
+      "year": 2026,
+      "period_type": "quarterly",
+      "quarter": 3,
+      "rcept_no": "20261116001460",
+      "report_code": "11014",
+      "fs_div": "CFS",
+      "revenue": 22079978000000.0,
+      "operating_income": 2919717000000.0,
+      "net_income": 1381691000000.0,
+      "total_assets": 83973974000000.0,
+      "total_liabilities": 49219804000000.0,
+      "total_equity": 34754170000000.0,
+      "current_assets": 49031594000000.0,
+      "current_liabilities": 37874910000000.0,
+      "cash_and_equivalents": 13574449000000.0,
+      "operating_cash_flow": 7382490000000.0,
+      "interest_expense": 2359300000000.0,
+      "operating_margin_pct": 13.223369153719267,
+      "net_margin_pct": 6.257664749484805,
+      "roa_pct": 1.5820843016782333,
+      "roe_pct": 3.969422958517166,
+      "current_ratio_pct": 129.45666141516904,
+      "debt_to_assets_pct": 58.61316507421692,
+      "debt_to_equity_pct": 141.62272901352557,
+      "equity_ratio_pct": 41.38683492578308,
+      "asset_turnover": 0.25282343574070293,
+      "interest_coverage": 1.2375352858898825,
+      "revenue_yoy_pct": 21.156445499933525,
+      "operating_income_yoy_pct": 71.50722343693576
     }
   ],
   "peers": [
@@ -2142,6 +2174,14 @@
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260515002071",
       "archive": "reports/2026/Quarterly_20260515002071.zip",
       "archive_status": "already_saved"
+    },
+    {
+      "year": 2026,
+      "label": "Quarterly",
+      "rcept_no": "20261116001460",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001460",
+      "archive": "reports/2026/Quarterly_20261116001460.zip",
+      "archive_status": "saved"
     }
   ],
   "warnings": [],
